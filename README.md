@@ -30,16 +30,16 @@ You need your own copy of the Japanese game. **No ROM is included here, so pleas
 | CRC32 | `94E5E239` |
 | SHA-1 | `3272789da5f6864df7837929e8c6a69183c8c257` |
 
-1. Download the `.bps` file from the [`patch`](patch) folder.
+1. Download the `.bps` file from the [latest release](../../releases/latest).
 2. Open a BPS patcher, such as [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) in your browser or Floating IPS.
 3. Choose your original ROM and the patch, then apply it.
 4. Play the new ROM in a DS emulator or on a real DS with a flashcart.
 
 If you have Python 3, you can download this whole repository and use the included script instead:
 
-    python3 apply_bps.py "Cinnamon Ball (Japan).nds" patch/cinnamon-ball-english-v1.0.bps "Cinnamon Ball (English).nds"
+    python3 apply_bps.py "Cinnamon Ball (Japan).nds" patch/cinnamon-ball-english-v1.1.bps "Cinnamon Ball (English).nds"
 
-The patched ROM should be 16,777,216 bytes with CRC32 `4D7EF47A`.
+The patched ROM should be 16,777,216 bytes with CRC32 `074480DC`.
 
 ## Known issues
 
@@ -50,6 +50,7 @@ Found a bug or some leftover Japanese? Please open an [issue](../../issues) and 
 
 ## Changes
 
+- **v1.1:** Cleaner lettering: "Stage Clear!", "Start!", "Game Over" and other titles are evenly spaced, and words no longer run together in the story, sweets names and credits.
 - **v1.0:** First public release.
 
 ## Credits
