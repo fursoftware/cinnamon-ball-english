@@ -5,11 +5,11 @@ A fan-made English translation of **Cinnamoroll: Cinnamon Ball – Kurukuru Swee
 
 | Title screen | Main menu | Story | Stage start |
 |:---:|:---:|:---:|:---:|
-| ![Title screen](images/01-title.png) | ![Main menu](images/02-main-menu.png) | ![A story page with Cinnamon and Cappuccino](images/03-story.png) | ![Stage 4, Library, starting](images/04-stage-start.png) |
-| **Farm** | **Cappuccino's House** | **Forest** | **Library** |
-| ![The Farm pinball table](images/05-farm.png) | ![The Cappuccino's House pinball table](images/06-cappuccinos-house.png) | ![Getting sweets on the Forest pinball table](images/07-forest.png) | ![The Library pinball table](images/08-library.png) |
-| **Friends Games** | **Fun Coloring** | **Sweets Album** | **High Score Book** |
-| ![The teacup minigame](images/09-cappuccino-game.png) | ![Coloring in a picture](images/10-coloring.png) | ![Strawberry Ice Cream in the Sweets Album](images/11-sweets-album.png) | ![The High Score Book](images/12-high-score-book.png) |
+| ![Title screen](images/01-title.png) | ![Main menu](images/02-main-menu.png) | ![A story page with Chiffon in her new pointy hat](images/03-story.png) | ![Stage 10, Beach, starting](images/04-stage-start.png) |
+| **Ski Slopes** | **Magic Shop** | **Park** | **Toy Shop** |
+| ![Three bells in a row on the Ski Slopes pinball table](images/05-ski-slopes.png) | ![The Magic Shop pinball table](images/06-magic-shop.png) | ![The Park pinball table](images/07-park.png) | ![Three trains in a row on the Toy Shop pinball table](images/08-toy-shop.png) |
+| **Beach** | **Friends Games** | **Fun Coloring** | **Sweets Album** |
+| ![Three fish in a row on the Beach pinball table](images/09-beach.png) | ![The Soccer minigame](images/10-soccer.png) | ![A colored-in picture of Milk riding a broom](images/11-coloring.png) | ![Fruit Parfait in the Sweets Album](images/12-sweets-album.png) |
 
 ## What is translated
 
@@ -35,6 +35,8 @@ You need your own copy of the Japanese game. **No ROM is included here, so pleas
 3. Choose your original ROM and the patch, then apply it.
 4. Play the new ROM in a DS emulator or on a real DS with a flashcart.
 
+The game has been played from start to finish on a real DS with a DSpico flashcart.
+
 If you have Python 3, you can download this whole repository and use the included script instead:
 
     python3 apply_bps.py "Cinnamon Ball (Japan).nds" patch/cinnamon-ball-english-v1.2.bps "Cinnamon Ball (English).nds"
@@ -43,7 +45,6 @@ The patched ROM should be 16,777,216 bytes with CRC32 `438FAB3A`.
 
 ## Known issues
 
-- The whole game has not been played through in English yet, so later stages may have problems.
 - Savestates only work with the version they were made in. Normal in-game saves are fine.
 
 Found a bug or some leftover Japanese? Please open an [issue](../../issues) and say where you were in the game. A screenshot helps a lot.
