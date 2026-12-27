@@ -37,9 +37,9 @@ You need your own copy of the Japanese game. **No ROM is included here, so pleas
 
 If you have Python 3, you can download this whole repository and use the included script instead:
 
-    python3 apply_bps.py "Cinnamon Ball (Japan).nds" patch/cinnamon-ball-english-v1.1.bps "Cinnamon Ball (English).nds"
+    python3 apply_bps.py "Cinnamon Ball (Japan).nds" patch/cinnamon-ball-english-v1.2.bps "Cinnamon Ball (English).nds"
 
-The patched ROM should be 16,777,216 bytes with CRC32 `074480DC`.
+The patched ROM should be 16,777,216 bytes with CRC32 `438FAB3A`.
 
 ## Known issues
 
@@ -50,6 +50,7 @@ Found a bug or some leftover Japanese? Please open an [issue](../../issues) and 
 
 ## Changes
 
+- **v1.2:** Redrawn "Stage Clear!" title: sharper letters with a clean, even outline.
 - **v1.1:** Cleaner lettering: "Stage Clear!", "Start!", "Game Over" and other titles are evenly spaced, and words no longer run together in the story, sweets names and credits.
 - **v1.0:** First public release.
 
